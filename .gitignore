@@ -1,0 +1,12 @@
+# Cloned project sources (not part of this repo)
+agent-frameworks/
+quant-trading/
+system-tools/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
