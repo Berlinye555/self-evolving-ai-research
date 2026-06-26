@@ -205,7 +205,7 @@ improving  improving  SkillRL             （规划中）  ClawQuant
 | SkillRL | [aiming-lab](https://github.com/aiming-lab/SkillRL) | [arXiv 2602.08234](https://arxiv.org/abs/2602.08234) |
 | Evolver | [EvoMap](https://github.com/EvoMap/evolver) | [arXiv 2604.15097](https://arxiv.org/abs/2604.15097) |
 | GBase | [garyqlin](https://github.com/garyqlin/gbase) | — |
-| Hermes Agent | [NousResearch](https://github.com/NousResearch/hermes-agent) · [中文文档](https://hermes-agent.nousresearch.com/docs/zh-Hans/) | — |
+| Hermes Agent | [NousResearch](https://github.com/NousResearch/hermes-agent) · [中文文档](https://hermes-agent.org/zh/) | — |
 | AgentLearn | [OnePunchMonk](https://github.com/OnePunchMonk/AgentLearn) | — |
 
 ### 系统工具

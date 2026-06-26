@@ -4,7 +4,7 @@
 > 团队：Nous Research
 > 语言：Python，MIT 协议，2026年3月发布
 > 源码：[github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-> 中文文档：[hermes-agent.nousresearch.com/docs/zh-Hans](https://hermes-agent.nousresearch.com/docs/zh-Hans/)
+> 中文文档：[hermes-agent.org/zh](https://hermes-agent.org/zh/)
 
 ---
 
